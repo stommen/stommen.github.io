@@ -29,6 +29,8 @@ horizontal: false
 
 <p style="text-align:left; font-size:16px">The course project (with Jonatan Haraldsson, in Keras) trained dense, Conv1D and LSTM networks on the Brutus data of Breen et al. and added an energy term to the loss with \( \alpha = 0.01 \). The energy term improved energy conservation but made the trajectories visually less similar to the true ones, and the report suggested tuning \( \alpha \) as future work. This project is a fresh re-implementation in PyTorch that does exactly that:</p>
 
+<!-- prettier-ignore-start -->
+
 | | TIF285 (2024) | This project |
 |---|---|---|
 | Framework | Keras | PyTorch |
@@ -38,6 +40,8 @@ horizontal: false
 | Energy term $$\alpha$$ | $$\alpha = 0.01$$, a few values tried | Sweep over 6 values × 2 seeds, chosen on validation |
 | Recurrent model | LSTM did worse than the dense network | LSTM did better than the dense MLP |
 {: .table .table-sm}
+
+<!-- prettier-ignore-end -->
 
 <p style="text-align:center; font-size:18px; font-weight: bold">Results</p>
 
@@ -52,6 +56,8 @@ horizontal: false
 
 <p style="text-align:left; font-size:16px">Increasing \( \alpha \) trades accuracy for energy conservation. The table below shows the two models at \( \alpha = 0 \) and at the \( \alpha \) chosen on validation (★, lowest validation drift with at most 5 % higher validation MAE than \( \alpha = 0 \)). The full sweep is in the <a href="https://github.com/stommen/three-body-nn#results" target="_blank" rel="noopener noreferrer">repository</a>.</p>
 
+<!-- prettier-ignore-start -->
+
 | Model | $$\alpha$$ | Test MAE (positions) | Energy drift, median |
 |---|---|---|---|
 | Dense MLP | 0 | 0.179 ± 0.004 | 0.308 ± 0.014 |
@@ -59,6 +65,8 @@ horizontal: false
 | LSTM | 0 | **0.137 ± 0.002** | 0.181 ± 0.002 |
 | LSTM | 0.03 ★ | 0.153 ± 0.001 | **0.068 ± 0.002** |
 {: .table .table-sm}
+
+<!-- prettier-ignore-end -->
 
 <div class="row justify-content-sm-center">
   <div class="col-sm-6 mt-3 mt-md-0">

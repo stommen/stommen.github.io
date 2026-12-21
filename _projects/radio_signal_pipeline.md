@@ -21,12 +21,16 @@ horizontal: false
 
 <p style="text-align:left; font-size:16px">A small, end-to-end data pipeline for LTE drive-test measurements: raw CSV files are ingested and validated into an SQLite database, features are built with SQL queries, and three models predicting the received signal strength (RSRP, dBm) are compared using spatial-block cross-validation.</p>
 
+<!-- prettier-ignore-start -->
+
 | Model | Idea |
 |---|---|
 | **Physics** | Log-distance path loss, $$\text{RSRP} = A - 10 \, n \log_{10}(d)$$, with $$A$$ and the exponent $$n$$ fitted per cell by least squares |
 | **ML** | Gradient-boosted trees on distance, frequency, direction and position |
 | **Hybrid** | The physics model + the same gradient-boosting model trained only on the **residual** the physics model leaves |
 {: .table .table-sm}
+
+<!-- prettier-ignore-end -->
 
 <p style="text-align:left; font-size:16px">The models are scored on held-out 150 m × 150 m spatial blocks rather than random rows, so a model is always tested on streets it has never seen. On real drive-test data from DTU <a href="https://doi.org/10.21227/1xf4-eg98" target="_blank" rel="noopener noreferrer">[1]</a>, the physics model gives an RMSE of <b>9.8 dB</b>, gradient boosting <b>5.7 dB</b> and the hybrid <b>5.8 dB</b>. Learning from data cuts the error by about 40 % compared with the fitted path-loss model, and a naive random-row split would have reported half the true error (2.9 dB). The physics-informed idea follows the hybrid modelling in my earlier <a href="https://stommen.github.io/projects/ml_stat/" target="_blank" rel="noopener noreferrer">TIF285 projects</a>.</p>
 
@@ -40,12 +44,16 @@ horizontal: false
 
 <p style="text-align:left; font-size:16px">Real DTU data: 57,586 samples, 57,238 after validation, giving 3,483 bins of 10 m in 79 blocks. 5-fold cross-validation, mean ± std over folds:</p>
 
+<!-- prettier-ignore-start -->
+
 | Model | RMSE, spatial-block CV [dB] | RMSE, random-row CV [dB] |
 |---|---|---|
 | Physics (log-distance, per cell) | **9.84 ± 1.73** | 9.27 ± 0.13 |
 | ML (gradient boosting) | **5.69 ± 0.69** | 2.90 ± 0.08 |
 | Hybrid (physics + ML on residual) | **5.76 ± 1.54** | 2.85 ± 0.10 |
 {: .table .table-sm}
+
+<!-- prettier-ignore-end -->
 
 <div class="row justify-content-sm-center">
   <div class="col-sm-9 mt-3 mt-md-0">

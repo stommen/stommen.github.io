@@ -25,13 +25,7 @@
     {
       "name": "Quantitative",
       "icon": "fa-solid fa-chart-line",
-      "keywords": [
-        "Machine learning and statistics",
-        "Data analysis",
-        "Mathematical modeling",
-        "Numerical simulation",
-        "Optimization"
-      ]
+      "keywords": ["Machine learning and statistics", "Data analysis", "Mathematical modeling", "Numerical simulation", "Optimization"]
     },
     {
       "name": "Programming",
@@ -48,11 +42,7 @@
     {
       "name": "Business",
       "icon": "fa-solid fa-briefcase",
-      "keywords": [
-        "Economics and business studies (60 ECTS)",
-        "Patent-landscape analysis",
-        "Presenting technical results to non-specialists"
-      ]
+      "keywords": ["Economics and business studies (60 ECTS)", "Patent-landscape analysis", "Presenting technical results to non-specialists"]
     }
   ],
   "work": [
