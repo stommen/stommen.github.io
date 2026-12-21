@@ -6,7 +6,7 @@
     "email": "oscar.stommendal01@gmail.com",
     "phone": "(+46)70 661 73 53",
     "url": "https://stommen.github.io",
-    "summary": "Hard-working, curious and very competitive Engineering Physics graduate from Chalmers University of Technology with a deep passion for science. With my calm, cheerful and humble personality, I am a team player who always strives to achieve the best results. I have a strong analytical ability and a methodical approach to problem-solving. I am also very driven and goal-oriented, which makes me very result-oriented.",
+    "summary": "Physics graduate with top grades who turns complex problems into models, code and clear decisions. Thrives in collaborative and challenging environments that result in innovation, impact, and individual growth. Experienced in Python-based modeling and data analysis from quantum-technology research and roles at Ericsson and GKN Aerospace, with 60 ECTS in business and economics and an exchange semester in Singapore.",
     "location": {
       "address": "Kemivägen 7A",
       "postalCode": "412 58",
@@ -23,19 +23,36 @@
   },
   "competences": [
     {
-      "name": "Practical experience of engineering work (mainly within programming) through internships"
+      "name": "Quantitative",
+      "icon": "fa-solid fa-chart-line",
+      "keywords": [
+        "Machine learning and statistics",
+        "Data analysis",
+        "Mathematical modeling",
+        "Numerical simulation",
+        "Optimization"
+      ]
     },
     {
-      "name": "Analytical and methodical"
+      "name": "Programming",
+      "icon": "fa-solid fa-code",
+      "keywords": [
+        "Python (Pandas, NumPy, Scikit-learn, TensorFlow, PyTorch, SciPy, QuTiP)",
+        "SQL (SQLite)",
+        "MATLAB",
+        "Git/GitHub",
+        "Excel/VBA",
+        "LaTeX"
+      ]
     },
     {
-      "name": "(Collaborative) Programming: Python, Git and Matlab"
-    },
-    {
-      "name": "Goal-oriented and competitive - hence very result-oriented"
-    },
-    {
-      "name": "Calm and planning"
+      "name": "Business",
+      "icon": "fa-solid fa-briefcase",
+      "keywords": [
+        "Economics and business studies (60 ECTS)",
+        "Patent-landscape analysis",
+        "Presenting technical results to non-specialists"
+      ]
     }
   ],
   "work": [
@@ -57,7 +74,7 @@
       "name": "GKN Aerospace, Trollhättan, Sweden",
       "position": "Research Technician",
       "startDate": "2023-09-01",
-      "endDate": "2024-06-27",
+      "endDate": "2024-05",
       "summary": "Optimized MATLAB and Python tools, improving processing time and engineering decision-making. Developed a Python package to automate QA, cutting preparation time and improving consistency. Coordinated with engineers and project managers to align tool improvements with operational needs."
     },
     {
@@ -73,6 +90,12 @@
       "startDate": "2025-09-01",
       "endDate": "2026-06-01",
       "summary": "Inspired students to study abroad by sharing my experiences, insights, and organizing events."
+    },
+    {
+      "name": "202Q-lab, Chalmers University of Technology, Gothenburg, Sweden",
+      "position": "Research Assistant",
+      "startDate": "2026-08-01",
+      "summary": "Model a new superconducting quantum device by fitting physical models to noisy measurement data to extract its key parameters. Automate measurements and data analysis in Python for experiments on FPGA-based control hardware."
     }
   ],
   "education": [
@@ -168,13 +191,13 @@
         },
         {
           "name": "Linux",
-          "proficiency": 60,
-          "category": "intermediate"
+          "proficiency": 40,
+          "category": "basic"
         },
         {
           "name": "Microsoft Azure",
-          "proficiency": 60,
-          "category": "intermediate"
+          "proficiency": 40,
+          "category": "basic"
         },
         {
           "name": "LabVIEW",

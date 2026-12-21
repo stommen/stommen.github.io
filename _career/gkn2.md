@@ -3,7 +3,7 @@ layout: page_w_pdf
 title: GKN Aerospace
 description: Research Technician – Digital Engineering and Simulation
 start_date: "2023-09-01"
-date_label: Sep 2023 - Jun 2024
+date_label: Sep 2023 - May 2024
 img: assets/img/gkn.png
 importance: 2
 category:
@@ -16,7 +16,7 @@ horizontal: false
 
 <!-- markdownlint-disable MD033 -->
 
-**Sep 2023 – June 2024**
+**Sep 2023 – May 2024**
 During the gap year I chose to have between my engineering BSc and MSc, I had the opportunity to extend my internship at GKN as a part-time intern, while also taking full-time economy courses at Gothenburg University. GKN is a leading global tier one supplier of airframe and engine structures, landing gear, electrical interconnection systems, transparencies, and aftermarket services. They also have production towards the space industry. Read more about GKN [here](https://www.gknaerospace.com/about-us/). I worked on two major projects that significantly enhanced my technical and collaborative skills:
 
 - **_Matlab Data Collection Project:_** I developed and expanded a Matlab script for data collection in preparation for an upcoming engine test. Entering this project, I was already comfortable with Matlab, and while it didn't develop my Matlab coding skills much further, it reinforced my confidence in my ability to tackle any challenge using this language.
