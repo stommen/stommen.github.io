@@ -3,10 +3,10 @@ layout: page
 title: Projects
 permalink: /projects/
 description: |
-  This page contains some of my works and reports, including my Bachelor's and Master's thesis. Note that some are written in Swedish.
+  This page contains some of my works and reports, including my Bachelor’s and Master’s thesis, as well as some personal projects. Note that some are written in Swedish.
 nav: true
 nav_order: 5
-display_categories: [Reports, Theses]
+display_categories: [Reports, Theses, Personal Projects]
 horizontal: false
 ---
 
