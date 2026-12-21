@@ -3,7 +3,7 @@ layout: page
 title: Computational Physics
 description: |
   Project reports as part of the FKA122 course at Chalmers.
-img: assets/img/comp_phys.pdf
+img: assets/img/comp_phys.png
 category: Reports
 display_categories:
 horizontal: false

@@ -3,7 +3,7 @@ layout: page
 title: ML and Statistics
 description: |
   Reports as part of the TIF285 course at Chalmers.
-img: assets/img/ML.pdf
+img: assets/img/ML.png
 category: Reports
 display_categories:
 horizontal: false

@@ -4,7 +4,7 @@ title: ICA Supermarket Mellerud
 description: Summerworker
 start_date: "2020-06-01"
 date_label: Summers 2020 - 2022
-img: assets/img/ica.pdf
+img: assets/img/ica.png
 importance: 2
 category:
 pdf: "ica_OS_aug23.pdf"

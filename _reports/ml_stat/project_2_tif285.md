@@ -4,7 +4,7 @@ description: |
   The Three-body Problem –
   Solving a Chaotic Motion Problem Using Deep
   Neural Networks.
-img: assets/img/project2.pdf
+img: assets/img/project2.png
 category:
 importance: 1
 layout: page_w_pdf

@@ -2,7 +2,7 @@
 title: "TIF285: Project 1"
 description: |
   Effective Field Theory Modeling.
-img: assets/img/Q-plot.pdf
+img: assets/img/Q-plot.png
 category:
 importance: 1
 layout: page_w_pdf

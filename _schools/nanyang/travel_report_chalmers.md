@@ -3,7 +3,7 @@ layout: page_w_pdf
 title: Travel Report
 description: |
   The official travel report requested by Chalmers intended for students who in the future would like to attend an exchange semester or two in Singapore (or elsewhere).
-img: "assets/img/title_fig.pdf"
+img: "assets/img/title_fig.jpg"
 importance: 1
 category: Nanyang
 pdf: "travel_report.pdf"
@@ -16,7 +16,7 @@ horizontal: false
 Hello there!
 
 <figure style="float: right; margin-left: 15px; width: 200px;">
-    <img src="/assets/img/me.pdf" alt="Me eating ''Stinky Tofu'' in Taiwan, the last stop of my exchange adventure." style="width: 100%;">
+    <img src="/assets/img/me.jpg" alt="Me eating ''Stinky Tofu'' in Taiwan, the last stop of my exchange adventure." style="width: 100%;">
     <figcaption style="text-align: left;">Me eating "Stinky Tofu" in Taiwan, the last stop of my exchange adventure.</figcaption>
 </figure>
 

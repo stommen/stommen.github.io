@@ -4,7 +4,7 @@ title: Ericsson
 description: Summer Intern 2025 - Emerging Compute
 start_date: "2025-06-01"
 date_label: Jun 2025 - Aug 2025
-img: assets/img/ericsson.pdf
+img: assets/img/ericsson.png
 importance: 2
 category:
 pdf: "reference_letter_ericsson_Oscar_Stommendal.pdf"

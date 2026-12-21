@@ -4,7 +4,7 @@ title: GKN Aerospace
 description: Research Technician – Digital Engineering and Simulation
 start_date: "2023-09-01"
 date_label: Sep 2023 - Jun 2024
-img: assets/img/gkn.pdf
+img: assets/img/gkn.png
 importance: 2
 category:
 pdf: "gkn_OS_july24.pdf"

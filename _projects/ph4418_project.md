@@ -2,7 +2,7 @@
 layout: page_w_pdf
 title: ML and AI<br><br>
 description: Report as part of the PH4418-course at NTU.
-img: assets/img/transformer.pdf
+img: assets/img/transformer.png
 pdf: Oscar_Stommendal_PH4418 Report_2025.pdf
 category: Reports
 display_categories:

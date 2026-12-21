@@ -1,7 +1,7 @@
 ---
 title: "Master’s Thesis<br><br>"
 description:
-img: assets/img/front_fig.pdf
+img: assets/img/front_fig.png
 category: Theses
 pdf: "msc_thesis.pdf"
 importance: 1

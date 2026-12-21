@@ -3,7 +3,7 @@ title: "TIF295 <br> Biophysics<br><br>"
 description: |
   Creation and characterization of lipid nanoparticles using nanoparticle tracking
   analysis and flourescent microscopy.
-img: assets/img/bio.pdf
+img: assets/img/bio.png
 category:
 importance: 1
 layout: page_w_pdf

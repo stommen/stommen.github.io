@@ -4,7 +4,7 @@ title: Nordisk Rörmärkning AB
 description: Part-time consulant
 start_date: "2021-01-01"
 date_label: 2021 - 2023
-img: assets/img/nrm.pdf
+img: assets/img/nrm.png
 importance: 2
 category:
 pdf: "nrm_OS_july24.pdf"

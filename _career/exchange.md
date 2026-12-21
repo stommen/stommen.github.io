@@ -4,7 +4,7 @@ title: Chalmers University of Technology
 description: Exchange Ambassador
 start_date: "2025-09-01"
 date_label: Sep 2025 - Jun 2026
-img: assets/img/chalmers.pdf
+img: assets/img/chalmers.png
 importance: 2
 category:
 pdf: "exchange_recommendation_letter.pdf"
