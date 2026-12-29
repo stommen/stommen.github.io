@@ -21,7 +21,7 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-Hard-working, curious and very competitive Engineering Physics graduate with a deep passion for science. I currently work as a Research Assistant in experimental superconducting quantum computing at Chalmers University of Technology, where I also hope to continue as a PhD student in the near future.
+Hard-working, curious and very competitive Engineering Physics graduate with a deep passion for science. I currently work as a Research Assistant in experimental superconducting quantum computing at Chalmers University of Technology. I am now looking for the next step in my career, either as a PhD student or as a trainee in a larger graduate program.
 
 Things that especially catches my eyes and ears include:
 
